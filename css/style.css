@@ -157,7 +157,7 @@ a.button:hover {
     font-weight: 400;
     padding: 0 0 30px 80px;
     font-size: 24px;                  /* 57px перекрывали друг друга с h1 — уменьшил */
-    color: #464545;
+    color: #727272;
 }
 
 .img-col {
@@ -251,6 +251,106 @@ a.button:hover {
 .card1 span{
     font-size: 24px
 }
+/*abobe*/
+
+.rel{
+    margin: 100px 150px;
+}
+
+.rel-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+.text-coll {
+    max-width: 624px; /* исправить */
+}
+
+.text-coll h1 {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    padding: 0 0 20px 80px;
+    font-size: 64px;                  /* 57px перекрывали друг друга с h1 — уменьшил */
+    color: #000000;
+}
+
+.text-coll h3 {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    padding: 0 0 30px 80px;
+    font-size: 24px;                  /* 57px перекрывали друг друга с h1 — уменьшил */
+    color: #651212;
+}
+
+.text-coll p {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    padding: 0 0 30px 80px;
+    font-size: 20px;                  /* 57px перекрывали друг друга с h1 — уменьшил */
+    color: #000000;
+}
+
+.img-coll {
+    max-width: 650px;
+    height: auto;
+}
+/*форма*/
+.contact {
+  max-width: 600px;
+  font-family: sans-serif;
+   margin-left: 240px;
+    margin-bottom: 60px;
+}
+
+.contact h2 {
+  font-size: 32px;
+  margin-bottom: 24px;
+}
+
+.contact-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Две равные колонки */
+  gap: 20px;
+}
+
+.contact-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.contact-form .full {
+  grid-column: 1 / -1;
+}
+
+.contact-form input,
+.contact-form textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d9d9d9;
+  border-radius: 6px;
+  font-family: inherit;
+}
+
+.contact-form button {
+  padding: 25px;
+  background: #000;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background: #333;
+}
+
 
 footer {
     display: flex;
@@ -285,4 +385,55 @@ footer {
 }
 .footer-info .logo {
     font-size: 32px;
+}
+@media (max-width: 1024px) {
+    .relc, .rel { margin: 60px 32px; }
+    .text-col h1, .text-col h3, .text-col p,
+    .text-coll h1, .text-coll h3, .text-coll p { padding-left: 0; }
+    .text-col h1 { font-size: 36px; }
+    .text-col h3 { font-size: 28px; }
+    .text-col p { font-size: 18px; }
+    .text-col p .button { margin-top: 0; }
+
+    .content, .content1 { padding: 60px 32px; margin-bottom: 0; }
+    .cards { flex-wrap: wrap; gap: 30px; }
+    .card { flex: 1 1 40%; }
+    .card h3 { font-size: 24px; }
+    .card p { font-size: 18px; }
+
+    .cards1 { flex-direction: column; gap: 20px; }
+    .card1 p { font-size: 20px; }
+    .card1 span { font-size: 18px; }
+
+    .contact { margin-left: 32px; margin-right: 32px; }
+    .footer1 pre { font-size: 20px; }
+    .icons { padding-right: 0; }
+}
+
+@media (max-width: 600px) {
+    header { flex-direction: column; gap: 12px; padding: 16px; }
+    nav { flex-wrap: wrap; justify-content: center; gap: 14px; }
+
+    .hero { min-height: 50vh; }
+    .hero h1 { font-size: 52px; padding-left: 16px; }
+    .hero h3 { font-size: 22px; padding-left: 16px; }
+    .hero .hero-button { margin-left: 16px; }
+
+    .help { padding: 30px 16px; }
+    .help .row { gap: 10px; margin-bottom: 10px; }
+
+    .relc-row, .rel-row { flex-direction: column; align-items: stretch; }
+    .relc, .rel { margin: 40px 16px; }
+    .text-coll h1 { font-size: 40px; }
+
+    .content, .content1 { padding: 40px 16px; }
+    .content h2, .content1 h2 { font-size: 32px; margin-bottom: 30px; text-align: center; }
+    .cards { flex-direction: column; text-align: center; }
+    .card1 { padding: 20px; }
+
+    .contact { margin-left: 16px; margin-right: 16px; }
+    .contact-form { grid-template-columns: 1fr; }
+
+    footer, .footer1 { flex-direction: column; justify-content: center; text-align: center; }
+    .footer1 pre { font-size: 16px; padding-left: 0; white-space: pre-wrap; }
 }

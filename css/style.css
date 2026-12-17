@@ -190,6 +190,7 @@ a.button:hover {
     font-size: 48px;
     margin: 0;
     margin-bottom: 55px;
+    text-transform: uppercase;
 }
 
 .card {
